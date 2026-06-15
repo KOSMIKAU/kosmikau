@@ -1,4 +1,5 @@
-## Hi there 👋
+link to my site w/ all the games
+https://kosmikau.github.io/
 
 <!--
 **KOSMIKAU/kosmikau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
